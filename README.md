@@ -2,6 +2,7 @@
 A curated list of awesome blogs, tutorials, courses, and resources for the Spring boot.
 
 # Best Blogs and Websites to learn Spring Boot
+* <a href="https://mockatoo.globalunderdog.com/docs/spring-boot" target="_blank">Mockatoo Spring Boot OAuth2 Guide</a> - Guide and runnable Spring Security example for testing `oauth2Login` in dev and CI without real OAuth credentials.
 * <a href="https://www.javaguides.net/p/spring-boot-tutorial.html" target="_blank">Java Guides </a> -  In-depth guides and tutorials on Java Ecosystem, Full-stack development and Spring Boot.
 * <a href="https://www.baeldung.com/spring-boot">Baeldung</a> - In-depth articles and tutorials in the Java ecosystem and web development, with a strong focus on Spring, Spring Security and RESTful APIs.
 * <a href="https://www.mkyong.com/tutorials/spring-boot-tutorials/">mkyong</a> - Code examples, how to guides, tutorials on Java ecosystem, Python and web development.
